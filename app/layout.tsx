@@ -25,12 +25,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <PlausibleProvider domain="rapidosaas.com" customDomain="https://plausible.codewithadu.de" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <PlausibleProvider domain="rapidosaas.com">
-          {children}
-        </PlausibleProvider>
+        {children}
       </body>
     </html>
   );
