@@ -45,14 +45,6 @@ export default function Home() {
               >
                 Docs
               </a>
-              <a
-                href="https://calendar.app.google/2hRoLPEAMBY4AVSq8"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="px-6 py-2 bg-green-500 text-white rounded-full font-medium hover:shadow-lg hover:scale-105 transition-all"
-              >
-                Want some Help?
-              </a>
             </div>
 
             {/* Mobile Menu Button */}
