@@ -15,13 +15,13 @@ export default function Home() {
             <a href="#top" className="flex items-center gap-3 hover:opacity-80 transition-opacity">
               <Image
                 src="/icon.png"
-                alt="Rapido SaaS Logo"
+                alt="Your SaaS Boilerplate Logo"
                 width={40}
                 height={40}
                 className="rounded-lg"
               />
               <span className="text-xl font-bold bg-linear-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                Rapido SaaS
+                Your SaaS Boilerplate
               </span>
             </a>
             
@@ -91,7 +91,7 @@ export default function Home() {
                   Docs
                 </a>
                 <a
-                  href="https://calendar.app.google/2hRoLPEAMBY4AVSq8"
+                  href="https://codewithadu.de"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-6 py-2 bg-green-500 text-white rounded-full font-medium hover:shadow-lg transition-all text-center"
@@ -134,7 +134,7 @@ export default function Home() {
 
               <div className="flex flex-col sm:flex-row gap-4 items-center">
                 <a
-                  href="https://github.com/rapidosaas"
+                  href="https://codewithadu.de"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-8 py-4 bg-linear-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold text-lg hover:shadow-2xl hover:scale-105 transition-all text-center"
@@ -424,7 +424,7 @@ export default function Home() {
               Save weeks of development time and focus on what matters—building your unique product.
             </p>
             <a
-              href="https://github.com/rapidosaas"
+              href="https://codewithadu.de"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block px-10 py-4 bg-linear-to-r from-blue-600 to-purple-600 text-white rounded-full font-semibold text-lg hover:shadow-2xl hover:scale-105 transition-all"
